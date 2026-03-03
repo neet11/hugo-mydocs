@@ -1,0 +1,2 @@
+# hugo-mydocs
+hugo docs
